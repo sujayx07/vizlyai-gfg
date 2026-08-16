@@ -2,9 +2,9 @@
 
 <img src="public/logo.png" alt="Viz.ai Logo" width="80" />
 
-# ✨ Viz.ai - Conversational AI for Business Intelligence
+# Viz.ai - AI Analytics Workspace for Business Teams
 
-### _Ask a question. Get an interactive dashboard. Instantly._ 
+### _Turn plain-language questions into trusted dashboards, KPIs, and decisions._
 
 [![Next.js 16](https://img.shields.io/badge/Next.js-16-black?style=for-the-badge&logo=next.js)](https://nextjs.org/)
 [![TypeScript 5](https://img.shields.io/badge/TypeScript-5-3178C6?style=for-the-badge&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
@@ -12,7 +12,7 @@
 [![Tailwind CSS 4](https://img.shields.io/badge/Tailwind_CSS-4-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)](https://tailwindcss.com/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green?style=for-the-badge)](LICENSE)
 
-**Viz.ai** transforms how you interact with business data. Simply type a question in plain English — _"Show me revenue by region"_ — and watch as AI generates a full interactive dashboard with charts, KPI cards, and executive-level insights. No SQL. No coding. Just answers.
+**Viz.ai** is a Next.js + Gemini-powered analytics workspace that converts natural-language prompts into interactive business intelligence outputs. Teams can query sales, insurance, e-commerce, or HR data, get schema-validated answers with anti-hallucination safeguards, and share insights through public dashboard links. It combines conversational AI, chart generation, KPI summaries, and collaboration in a single product-ready interface.
 
 ---
 
